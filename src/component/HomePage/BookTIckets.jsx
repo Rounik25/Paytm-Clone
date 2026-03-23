@@ -1,8 +1,22 @@
 import { TicketOption } from "../../utils/HomePage/BookTicketsData"
 import { useState } from "react";
+import { CityDropdown } from "./CityDropdown";
+import { ChevronDown } from "lucide-react";
+
+const cities = [
+    { code: "DEL", name: "Delhi", airport: "Indira Gandhi Airport" },
+    { code: "BOM", name: "Mumbai", airport: "Chhatrapati Shivaji Maharaj Airport" },
+    { code: "BLR", name: "Bengaluru", airport: "Kempegowda Airport" },
+    { code: "HYD", name: "Hyderabad", airport: "Rajiv Gandhi International Airport" },
+];
+
 
 export function BookTickets() {
     const [tripType, setTripType] = useState("oneway");
+    const [fromCity, setFromCity] = useState("DEL");
+    const [toCity, setToCity] = useState("BOM");
+    const [openTo, setOpenTo] = useState(false);
+    const [openFrom, setOpenFrom] = useState(false);
     return (
         <div className="flex flex-col h-full w-295 bg-white rounded-xl p-5 justify-between">
             <div className="relative flex h-17 w-full justify-between">
@@ -67,19 +81,63 @@ export function BookTickets() {
                     </label>
 
                 </div>
-                <div className="flex h-15 pb-3 border-b-1 w-full border-gray-300">
+                <div className="flex h-15 border-b-1 w-full border-gray-300">
                     <div className="flex h-full w-98 pr-2">
-                        <div className="flex flex-col h-full w-44 justify-end">
-                            <div className="flex h-4 text-xs text-gray-400">From</div>
-                            <div className="flex h-6 font-semibold"></div>
+                        <CityDropdown
+                            open={openFrom}
+                            setOpen={setOpenFrom}
+                            label="From"
+                            value={fromCity}
+                            onChange={setFromCity}
+                            options={cities}
+                        />
+
+                        <button
+                            onClick={() => { }}
+                            className="h-full flex items-end py-2 cursor-pointer"
+                        >
+                            <img
+                                src="src/assets/HomePage/BookTicktes/swap.png"
+                                alt="swap"
+                                className="h-6 w-6 ml-1 mr-2"
+                            />
+                        </button>
+                        <div className="border-r border-gray-300 mb-2">
+                            <CityDropdown
+                                open={openTo}
+                                setOpen={setOpenTo}
+                                label="To"
+                                value={toCity}
+                                onChange={setToCity}
+                                options={cities}
+                            />
                         </div>
-                        <div>
-                            <img src="src\assets\HomePage\BookTicktes\swap.png" alt="swap" className="h-4 w-4"/>
+                    </div>
+                    <div className="flex flex w-90 h-full p-2 gap-4">
+                        <div className="flex-col border-r border-gray-300">
+                            <div className="h-4 w-40 text-gray-400 text-xs">Depart</div>
+                            <div className="h-8 w-40 font-semibold">Fri, 27 Mar 26</div>
                         </div>
-                        <div className="flex flex-col h-full w-44 justify-end">
-                            <div className="flex h-4 text-xs text-gray-400">To</div>
-                            <div className="flex h-6 font-semibold"></div>
+                        <div className="flex-col border-r border-gray-300">
+                            <div className="h-4 w-40 text-gray-400 text-xs">Return</div>
+                            <div className="h-8 w-40 text-cyan-500 font-semibold">Add Return</div>
                         </div>
+                    </div>
+                    <div className="flex flex-1 py-2 justify-between pr-5">
+                        <div className="flex flex-col h-full w-40">
+                            <div className="flex h-4 text-gray-400 text-xs w-40">Passenger & Class</div>
+                            <div className="flex w-full overflow-hidden ">
+                                <div className="flex w-35">
+                                    1 Traveller, Economy
+                                </div>
+                                <div className="w-5">
+                                    <ChevronDown />
+                                </div>
+                            </div>
+                        </div>
+                        <button className="flex h-full w-35 p-5 bg-cyan-500 text-white rounded-lg items-center justify-center">
+                            <div>Search Flights</div>
+                        </button>
                     </div>
                 </div>
             </div>
