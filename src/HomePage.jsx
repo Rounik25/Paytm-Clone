@@ -5,7 +5,7 @@ import { StaticCards } from "./component/HomePage/StaticCards";
 
 export function HomePage(){
     return(
-        <div className="flex flex-col gap-7">
+        <div className="flex flex-col gap-7 custom-scrollbar">
             <div className="flex h-60 justify-center gap-5">
                 <div className="flex flex-col h-full w-215 bg-white p-4 rounded-2xl">
                     <div className="text-lg font-semibold">Recharges & Bill Payments</div>
@@ -31,7 +31,6 @@ export function HomePage(){
             <div className="flex h-77 justify-center">
                 <BookTickets />
             </div>
-
         </div>
     )
 }

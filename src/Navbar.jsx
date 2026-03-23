@@ -2,12 +2,12 @@ import { NavLink } from "react-router-dom"
 
 export function Navbar(){
     return(
-        <div className="flex h-full w-320 items-center justify-center">
+        <div className="flex h-full w-295 items-center justify-center">
             <div className="flex justify-center items-center h-full pr-5">
                 <img src="src\assets\Navbar_logo.svg" alt="Navbar logo" className="cursor-pointer" />
             </div>
-            <nav className="flex sm:gap-5 text-md">
-                <NavLink to="/" className="flex min-h-0 h-15 max-w-50 min-w-0 font-semibold item-center justify-center py-3">
+            <nav className="flex sm:gap-5 text-sm">
+                <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Recharge & Bills
                     </div>
@@ -15,7 +15,7 @@ export function Navbar(){
                         <img src="src\assets\down.svg" alt=" down" className="h-5" />
                     </div>
                 </NavLink>
-                <NavLink to="/" className="flex min-h-0 h-15 max-w-50 min-w-0 font-semibold item-center justify-center py-3">
+                <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Ticket Booking
                     </div>
@@ -23,7 +23,7 @@ export function Navbar(){
                         <img src="src\assets\down.svg" alt=" down" className="h-5" />
                     </div>
                 </NavLink>
-                <NavLink to="/" className="flex min-h-0 h-15 max-w-50 min-w-0 font-semibold item-center justify-center py-3">
+                <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Payments & Services
                     </div>
@@ -31,7 +31,7 @@ export function Navbar(){
                         <img src="src\assets\down.svg" alt=" down" className="h-5" />
                     </div>
                 </NavLink>
-                <NavLink to="/" className="flex min-h-0 h-15 max-w-50 min-w-0 font-semibold item-center justify-center py-3">
+                <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Paytm for Business
                     </div>
@@ -39,7 +39,7 @@ export function Navbar(){
                         <img src="src\assets\down.svg" alt=" down" className="h-5" />
                     </div>
                 </NavLink>
-                <NavLink to="/" className="flex min-h-0 h-15 max-w-50 min-w-0 font-semibold item-center justify-center py-3">
+                <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Company
                     </div>
