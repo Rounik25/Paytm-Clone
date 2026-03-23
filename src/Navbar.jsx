@@ -1,4 +1,14 @@
 import { NavLink } from "react-router-dom"
+import NavDropdown from "./component/Navbar/Dropdown";
+
+const data = [
+  [{ id: 1, name: "Flight Tickets", link: "/flights" }],
+  [
+    { id: 2, name: "Payments", link: "/payments" },
+    { id: 3, name: "Loans & Credit cards", link: "/payments/loans-credit-cards" },
+    { id: 4, name: "Wealth", link: "/payments/wealth" },
+  ],
+];
 
 export function Navbar(){
     return(
@@ -15,14 +25,15 @@ export function Navbar(){
                         <img src="src\assets\down.svg" alt=" down" className="h-5" />
                     </div>
                 </NavLink>
-                <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
+                <NavDropdown label="Ticket Booking" data={data} />
+                {/* <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Ticket Booking
                     </div>
                     <div className="flex h-full items-center p-1">
                         <img src="src\assets\down.svg" alt=" down" className="h-5" />
                     </div>
-                </NavLink>
+                </NavLink> */}
                 <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Payments & Services

@@ -16,9 +16,9 @@ export function PaytmMoney(){
                     <ArrowRight />
                 </button>
                 <div className="text-smallest text-gray-500">Investment in securities market are subject to market risks, read all the related documents carefully <br />before investing. The securities are quoted as an example and not as a recommendation. Margin Funding <br /> as subject to the provisions of SEBI Circular CIR/MRD/DP/54/2017 dated June 13, 2017, and the terms and <br /> conditions mentioned in rights and obligations statement issued by the Paytm Money Limited. For detailed <br /> disclaimer please visit: <a href="https://www.paytmmoney.com" className="text-sky-400">https://www.paytmmoney.com</a></div>
-            </div>
+            </div> 
             <div className="w-1/2 h-full flex flex-col">
-                <img src="src\assets\HomePage\PaytmMoney.avif" alt="PaytmMoney" className="object-cover"/>
+                <img src="src\assets\HomePage\PaytmMoney.avif" alt="PaytmMoney" className="object-cover rounded-xl"/>
             </div>
         </div>
     )

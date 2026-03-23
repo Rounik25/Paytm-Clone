@@ -36,7 +36,7 @@ export function Credit_Insurance() {
                     <div className="absolute inset-x-0 top-0 h-1/2 bg-[#eaf1f8]" />
 
                     {/* bottom background */}
-                    <div className="absolute inset-x-0 bottom-0 h-1/2 bg-[#f7f7f7]" />
+                    <div className="absolute inset-x-0 bottom-0 h-1/2 bg-white" />
 
                     {/* gradient waves (same origin, increasing height) */}
 
