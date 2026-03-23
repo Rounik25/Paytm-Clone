@@ -5,6 +5,8 @@ import { StaticCards } from "./component/HomePage/StaticCards";
 import { PayAnyone } from "./component/HomePage/PayAnyone";
 import { CustomerSupport } from "./component/HomePage/CustomerSupport";
 import { Credit_Insurance } from "./component/HomePage/Credit_Insurance";
+import { PaytmMoney } from "./component/HomePage/PaytmMoney";
+import { PaytmBussiness } from "./component/HomePage/PaytmBussiness";
 
 export function HomePage(){
     return(
@@ -42,9 +44,18 @@ export function HomePage(){
             <div className="flex h-17.5 justify-center">
                 <CustomerSupport />
             </div>
+
             <div className="flex h-182 justify-center">
                 <Credit_Insurance />
             </div>  
+
+            <div className="flex h-150 justify-center">
+                <PaytmMoney />
+            </div>
+
+            <div className="flex h-150 justify-center">
+                <PaytmBussiness />
+            </div>
 
         </div>
     )
