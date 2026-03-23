@@ -4,7 +4,7 @@ export function Navbar(){
     return(
         <div className="flex h-full w-320 items-center justify-center">
             <div className="flex justify-center items-center h-full pr-5">
-                <img src="src\assets\Navbar_logo.svg" alt="Navbar logo" />
+                <img src="src\assets\Navbar_logo.svg" alt="Navbar logo" className="cursor-pointer" />
             </div>
             <nav className="flex sm:gap-5 text-md">
                 <NavLink to="/" className="flex min-h-0 h-15 max-w-50 min-w-0 font-semibold item-center justify-center py-3">
@@ -51,12 +51,12 @@ export function Navbar(){
                     <div className="flex h-full items-center">
                         <img src="src\assets\download.svg" alt="download logo" className="h-4" />
                     </div>
-                    <button className="flex h-full items-center text-sky-800 font-semibold">
+                    <button className="flex h-full items-center text-sky-800 font-semibold cursor-pointer">
                         Download App
                     </button>
                 </div>
                 <div className="flex h-15 items-center">
-                    <button className="flex rounded-full h-9 bg-blue-950 pl-0.5 pr-5">
+                    <button className="flex rounded-full h-9 bg-blue-950 pl-0.5 pr-5 cursor-pointer">
                         <div className="flex items-center">
                             <img src="src\assets\logoutImg.svg" alt="Sign In" className="h-8" />
                             <div className="text-white font-semibold ml-2">Sign In</div>

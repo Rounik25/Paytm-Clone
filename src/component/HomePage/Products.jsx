@@ -1,0 +1,20 @@
+import { productData } from "../../utils/HomePage/productsData"
+
+export function Products() {
+    return (
+        <div className="flex h-full w-full justify-evenly">
+            {productData.map(data => {
+                return (
+                    <button 
+                        key={data.id}
+                        onClick={() => {}} 
+                        className="flex flex-col min-h-0 min-w-0 h-40 w-30 p-5 pb-3 cursor-pointer justify-center hover:shadow-xl rounded-xl items-center"
+                    >
+                        <img src={data.icon} alt="Mobile Recharge" className="h-15 w-fit p-1" />
+                        <div className="flex flex-wrap h-15 text-sm text-center items-center p-1 font-semibold">{data.name}</div>
+                    </button>
+                )
+            })}
+        </div>
+    )
+}
