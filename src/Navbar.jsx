@@ -4,7 +4,7 @@ export function Navbar(){
     return(
         <div className="flex h-full w-295 items-center justify-center">
             <div className="flex justify-center items-center h-full pr-5">
-                <img src="src\assets\Navbar_logo.svg" alt="Navbar logo" className="cursor-pointer" />
+                <img src="src\assets\PaytmLogo.svg" alt="Navbar logo" className="cursor-pointer" />
             </div>
             <nav className="flex sm:gap-5 text-sm">
                 <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">

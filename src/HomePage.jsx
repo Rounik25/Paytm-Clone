@@ -2,6 +2,9 @@ import { BookTickets } from "./component/HomePage/BookTIckets";
 import { Products } from "./component/HomePage/Products";
 import { Recharge } from "./component/HomePage/Recharge";
 import { StaticCards } from "./component/HomePage/StaticCards";
+import { PayAnyone } from "./component/HomePage/PayAnyone";
+import { CustomerSupport } from "./component/HomePage/CustomerSupport";
+import { Credit_Insurance } from "./component/HomePage/Credit_Insurance";
 
 export function HomePage(){
     return(
@@ -31,6 +34,18 @@ export function HomePage(){
             <div className="flex h-77 justify-center">
                 <BookTickets />
             </div>
+
+            <div className="flex h-150 justify-center">
+                <PayAnyone />
+            </div>
+
+            <div className="flex h-17.5 justify-center">
+                <CustomerSupport />
+            </div>
+            <div className="flex h-182 justify-center">
+                <Credit_Insurance />
+            </div>  
+
         </div>
     )
 }

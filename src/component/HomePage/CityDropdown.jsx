@@ -44,7 +44,7 @@ export function CityDropdown({ label, value, onChange, options, open, setOpen })
             <div
                 className={`relative ${open ? "z-50  w-95" : ""} p-2 overflow-hidden bg-white transition-all duration-200 ${
                     open
-                        ? "rounded-xl border border-cyan-400 shadow-xl"
+                        ? "rounded-xl border border-sky-400 shadow-xl"
                         : "w-44 border-none shadow-none"
                 }`}
             >
