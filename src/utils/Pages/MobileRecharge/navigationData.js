@@ -16,7 +16,7 @@ export const navigationData = [
         id: 1,
         name: "Prepaid/Postpaid",
         icon: prepaidPostpaid,
-        link: "/rechargeBill/mobileRecharge",
+        link: "mobileRecharge",
     },
     {
         id: 2,
@@ -28,7 +28,7 @@ export const navigationData = [
         id: 3,
         name: "DTH",
         icon: dth,
-        link: "/toBeUpdated",
+        link: "dthRecharge",
     },
     {
         id: 4,

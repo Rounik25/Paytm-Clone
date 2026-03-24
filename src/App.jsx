@@ -1,8 +1,11 @@
-import { Routes, Route } from "react-router-dom"
-import { Navbar } from "./Navbar"
-import { HomePage } from "./pages/HomePage"
+import { Routes, Route } from "react-router-dom";
+import { Navbar } from "./Navbar";
+import { HomePage } from "./pages/HomePage";
 import { Footer } from "./Footer";
-import { MobileRecharge } from "./pages/MobileRecharge";
+import { MobileRecharge } from "./component/RechargeAndBills/MobileRecharge";
+import { Navigate } from "react-router-dom";
+import { RechargeAndBills } from "./pages/RechargeAndBills";
+import { DthRecharge } from "./component/RechargeAndBills/DthRecharge";
 
 function App() {
   return (
@@ -14,9 +17,13 @@ function App() {
       <main>
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/rechargeBill/mobileRecharge" element={<MobileRecharge />} />
-          <Route path="/rechargeBill/dthRecharge" element={<HomePage />} />
-          <Route path="/rechargeBill/fastTagRecharge" element={<HomePage />} />
+
+          <Route path="/rechargeBill" element={<RechargeAndBills />}>
+            <Route index element={<Navigate to="mobileRecharge" replace />} />
+            <Route path="mobileRecharge" element={<MobileRecharge />} />
+            <Route path="dthRecharge" element={<DthRecharge />} />
+            <Route path="fastTagRecharge" element={<HomePage />} />
+          </Route>
         </Routes>
       </main>
 
