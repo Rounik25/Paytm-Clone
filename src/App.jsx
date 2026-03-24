@@ -1,6 +1,7 @@
 import { Routes, Route } from "react-router-dom"
 import { Navbar } from "./Navbar"
 import { HomePage } from "./HomePage"
+import { Footer } from "./Footer";
 
 function App() {
   return (
@@ -15,7 +16,9 @@ function App() {
         </Routes>
       </main>
 
-      <div className="flex bg-white">I am Footer</div>
+      <div className="flex bg-white">
+        <Footer />
+      </div>
     </div>
   );
 }
