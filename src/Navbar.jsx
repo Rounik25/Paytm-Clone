@@ -1,27 +1,18 @@
-import { NavLink } from "react-router-dom"
 import NavDropdown from "./component/Navbar/Dropdown";
-
-const data = [
-  [{ id: 1, name: "Flight Tickets", link: "/flights" }],
-  [
-    { id: 2, name: "Payments", link: "/payments" },
-    { id: 3, name: "Loans & Credit cards", link: "/payments/loans-credit-cards" },
-    { id: 4, name: "Wealth", link: "/payments/wealth" },
-  ],
-];
+import { RechargeBillsData, TicketBookingData, PaymentServicesData, paytmForBusinessData, companyData } from "./utils/Navbar/dropdown_data";
 
 export function Navbar(){
     return(
         <div className="flex h-full w-300 items-center justify-between">
-            <div className="flex justify-center items-center h-full pr-5">
+            <div className="flex justify-center items-center h-full pr-5 pl-2">
                 <img src="src\assets\PaytmLogo.svg" alt="Navbar logo" className="cursor-pointer" />
             </div>
             <nav className="flex sm:gap-5 text-sm flex-1 justify-evenly">
-                <NavDropdown label="Ticket Booking" data={data} />
-                <NavDropdown label="Ticket Booking" data={data} />
-                <NavDropdown label="Ticket Booking" data={data} />
-                <NavDropdown label="Ticket Booking" data={data} />
-                <NavDropdown label="Ticket Booking" data={data} />
+                <NavDropdown label="Recharge & Bills" data={RechargeBillsData} />
+                <NavDropdown label="Ticket Booking" data={TicketBookingData} />
+                <NavDropdown label="Payments & Services" data={PaymentServicesData} />
+                <NavDropdown label="Paytm for Business" data={paytmForBusinessData} />
+                <NavDropdown label="Company" data={companyData} />
                 {/* <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Recharge & Bills

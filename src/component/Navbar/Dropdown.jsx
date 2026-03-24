@@ -86,7 +86,7 @@ export default function NavDropdown({
       )}
       <button
         type="button"
-        className="inline-flex items-center gap-1 font-medium text-slate-900"
+        className="inline-flex items-center gap-1 font-medium "
         aria-expanded={isOpen}
       >
         <span>{label}</span>
@@ -138,7 +138,7 @@ export default function NavDropdown({
                     type="button"
                     onClick={() => handleNavigate(group.trigger.link)}
                     className={cn(
-                      "flex w-full items-center justify-between gap-4 px-5 py-3 text-left text-lg font-medium text-slate-900 transition hover:bg-sky-50 hover:text-sky-600",
+                      "flex w-full items-center justify-between gap-4 px-5 py-3 text-left text-sm font-medium transition hover:bg-sky-50 hover:text-sky-600",
                       isActive && "bg-sky-50 text-sky-600",
                       itemClassName
                     )}
@@ -153,7 +153,7 @@ export default function NavDropdown({
             {activeGroup && activeGroup.hasNested && (
               <div
                 className={cn(
-                  "absolute left-56 -top-3 min-w-70 rounded-lg bg-white py-3 shadow-2xl",
+                  "absolute left-56 -top-3 min-w-50 rounded-lg bg-white py-3 shadow-2xl",
                   nestedClassName
                 )}
               >
@@ -162,7 +162,7 @@ export default function NavDropdown({
                     key={child.id}
                     type="button"
                     onClick={() => handleNavigate(child.link)}
-                    className="block w-full px-5 py-3 text-left text-lg font-medium text-slate-900 transition hover:bg-sky-50 hover:text-sky-600"
+                    className="block w-full px-5 py-3 text-left text-sm font-medium transition hover:bg-sky-50 hover:text-sky-600"
                   >
                     {child.name}
                   </button>
