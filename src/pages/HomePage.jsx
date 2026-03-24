@@ -1,16 +1,16 @@
-import { BookTickets } from "./component/HomePage/BookTIckets";
-import { Products } from "./component/HomePage/Products";
-import { Recharge } from "./component/HomePage/Recharge";
-import { StaticCards } from "./component/HomePage/StaticCards";
-import { PayAnyone } from "./component/HomePage/PayAnyone";
-import { CustomerSupport } from "./component/HomePage/CustomerSupport";
-import { Credit_Insurance } from "./component/HomePage/Credit_Insurance";
-import { PaytmMoney } from "./component/HomePage/PaytmMoney";
-import { PaytmBussiness } from "./component/HomePage/PaytmBussiness";
+import { BookTickets } from "../component/HomePage/BookTIckets";
+import { Products } from "../component/HomePage/Products";
+import { Recharge } from "../component/HomePage/Recharge";
+import { StaticCards } from "../component/HomePage/StaticCards";
+import { PayAnyone } from "../component/HomePage/PayAnyone";
+import { CustomerSupport } from "../component/HomePage/CustomerSupport";
+import { Credit_Insurance } from "../component/HomePage/Credit_Insurance";
+import { PaytmMoney } from "../component/HomePage/PaytmMoney";
+import { PaytmBussiness } from "../component/HomePage/PaytmBussiness";
 
 export function HomePage(){
     return(
-        <div className="flex flex-col gap-7 custom-scrollbar">
+        <div className="flex flex-col gap-7 custom-scrollbar py-5">
             <div className="flex h-60 justify-center gap-5">
                 <div className="flex flex-col h-full w-215 bg-white p-4 rounded-2xl">
                     <div className="text-lg font-semibold">Recharges & Bill Payments</div>

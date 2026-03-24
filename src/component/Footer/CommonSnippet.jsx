@@ -21,7 +21,7 @@ export function CommonSnippet({open, handleClick, data, clickText}){
                         <div className="grid grid-cols-[1fr_1fr_1fr_1fr_1fr_1fr] w-full text-gray-500 py-5 gap-8">
                             {data.map(d => {
                                 return(
-                                    <button className="text-xs cursor-pointer text-left flex">{d}</button>
+                                    <button key={d.text} className="text-xs cursor-pointer text-left flex" onClick={() => {window.open(d.link, "_blank")}}>{d.text}</button>
                                 )
                             })}
                         </div>

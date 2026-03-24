@@ -59,7 +59,7 @@ export default function NavDropdown({
       return;
     }
 
-    // window.location.href = link;
+    window.open(link, "_blank")
   };
 
   const handleMouseEnterDropdown = () => {
