@@ -7,7 +7,7 @@ export function Products() {
                 return (
                     <button 
                         key={data.id}
-                        onClick={() => {}} 
+                        onClick={() => window.open(data.link, "_blank")}
                         className="flex flex-col min-h-0 min-w-0 h-40 w-30 p-5 pb-3 cursor-pointer justify-center hover:shadow-xl rounded-xl items-center"
                     >
                         <img src={data.icon} alt="Mobile Recharge" className="h-15 w-fit p-1" />

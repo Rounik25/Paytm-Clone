@@ -1,11 +1,14 @@
 import NavDropdown from "./component/Navbar/Dropdown";
 import { RechargeBillsData, TicketBookingData, PaymentServicesData, paytmForBusinessData, companyData } from "./utils/Navbar/dropdown_data";
+import PaytmLogo from "./assets/PaytmLogo.svg"
+import download from "./assets/download.svg"
+import logoutImg from "./assets/logoutImg.svg"
 
 export function Navbar(){
     return(
         <div className="flex h-full w-300 items-center justify-between">
             <div className="flex justify-center items-center h-full pr-5 pl-2">
-                <img src="src\assets\PaytmLogo.svg" alt="Navbar logo" className="cursor-pointer" />
+                <img src={PaytmLogo} alt="Navbar logo" className="cursor-pointer" />
             </div>
             <nav className="flex sm:gap-5 text-sm flex-1 justify-evenly">
                 <NavDropdown label="Recharge & Bills" data={RechargeBillsData} />
@@ -56,7 +59,7 @@ export function Navbar(){
                 </NavLink> */}
                 <div className="flex gap-1 ml-3">
                     <div className="flex h-full items-center">
-                        <img src="src\assets\download.svg" alt="download logo" className="h-4" />
+                        <img src={download} alt="download logo" className="h-4" />
                     </div>
                     <button className="flex h-full items-center text-blue-950 font-semibold cursor-pointer">
                         Download App
@@ -65,7 +68,7 @@ export function Navbar(){
                 <div className="flex h-15 items-center">
                     <button className="flex rounded-full h-9 bg-blue-950 pl-0.5 pr-5 cursor-pointer">
                         <div className="flex items-center">
-                            <img src="src\assets\logoutImg.svg" alt="Sign In" className="h-8" />
+                            <img src={logoutImg} alt="Sign In" className="h-8" />
                             <div className="text-white font-semibold ml-2">Sign In</div>
                         </div>
 

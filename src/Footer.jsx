@@ -3,6 +3,13 @@ import { MoreAboutPaytm } from "./component/Footer/MoreAboutPaytm";
 import { Career } from "./component/Footer/Career";
 import { CommonSnippet } from "./component/Footer/CommonSnippet";
 import { investorData, companyData, rechargeAndBillsData, loanAndInsuranceData, bookTravelData, investmentsData, loansAndCreditData, financialToolsData } from "./utils/Footer/headingData";
+import facebook from "./assets/Footer/facebook.svg"
+import instagram from "./assets/Footer/instagram.svg"
+import linkedin from "./assets/Footer/linkedin.svg"
+import twitter from "./assets/Footer/twitter.svg"
+import youtube from "./assets/Footer/youtube.svg"
+
+
 
 export function Footer(){
     const [open, setOpen] = useState("")
@@ -27,11 +34,11 @@ export function Footer(){
                 <div className="flex-1">© 2025 Paytm</div>
                 <div className="flex gap-3 items-center">
                     <div>Follow Us</div>
-                    <img src="src\assets\Footer\facebook.svg" alt="facbook" className="cursor-pointer"/>
-                    <img src="src\assets\Footer\twitter.svg" alt="x" className="cursor-pointer"/>
-                    <img src="src\assets\Footer\youtube.svg" alt="yt" className="cursor-pointer"/>
-                    <img src="src\assets\Footer\linkedin.svg" alt="linkedin" className="cursor-pointer"/>
-                    <img src="src/assets/Footer/instagram.svg" alt="insta" className="cursor-pointer"/>
+                    <img src={facebook} alt="facbook" className="cursor-pointer"/>
+                    <img src={twitter} alt="x" className="cursor-pointer"/>
+                    <img src={youtube} alt="yt" className="cursor-pointer"/>
+                    <img src={linkedin} alt="linkedin" className="cursor-pointer"/>
+                    <img src={instagram} alt="insta" className="cursor-pointer"/>
                 </div>
             </div>
             <div className="w-full h-3.5 bg-sky-400"></div>

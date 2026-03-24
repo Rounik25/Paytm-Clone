@@ -1,4 +1,13 @@
 import { X, Plus } from "lucide-react"
+import logo1 from "../../assets/Footer/logo1.svg"
+import logo2 from "../../assets/Footer/logo2.svg"
+import logo3 from "../../assets/Footer/logo3.svg"
+import security1 from "../../assets/Footer/security1.png"
+import security2 from "../../assets/Footer/security2.svg"
+import security3 from "../../assets/Footer/security3.svg"
+import security4 from "../../assets/Footer/security4.svg"
+import security5 from "../../assets/Footer/security5.svg"
+import security6 from "../../assets/Footer/security6.svg"
 
 export function MoreAboutPaytm({open, handleClick}){
     return(
@@ -103,7 +112,7 @@ export function MoreAboutPaytm({open, handleClick}){
                                 <div className="flex gap-3">
                                     <div className="flex w-1/4 rounded-lg border border-gray-400 px-7 py-2 items-center h-30 gap-2">
                                         <div className="w-30">
-                                            <img src="src\assets\Footer\logo1.svg" alt="logo1" />
+                                            <img src={logo1} alt="logo1" />
                                         </div>
                                         <div className="text-sm text-black">
                                             <span className="font-semibold">24X7 Help </span> If we fall short of, your expectaitons in any way, let us know.
@@ -111,7 +120,7 @@ export function MoreAboutPaytm({open, handleClick}){
                                     </div>
                                     <div className="flex w-3/8 rounded-lg border border-gray-400 px-7 py-2 items-center h-30 gap-2">
                                         <div className="w-30">
-                                            <img src="src\assets\Footer\logo2.svg" alt="logo1" />
+                                            <img src={logo2} alt="logo2" />
                                         </div>
                                         <div className="text-sm text-black">
                                             <span className="font-semibold">100% Assurance </span> If you face any issue, your money is immediately refunded. Sit back shop on.
@@ -119,7 +128,7 @@ export function MoreAboutPaytm({open, handleClick}){
                                     </div>
                                     <div className="flex w-3/8 rounded-lg border border-gray-400 px-7 py-2 items-center h-30 gap-2">
                                         <div className="w-30">
-                                            <img src="src\assets\Footer\logo3.svg" alt="logo1" />
+                                            <img src={logo3} alt="logo3" />
                                         </div>
                                         <div className="text-sm text-black">
                                             <span className="font-semibold">Paytm Trust </span> Your money is yours. All refunds come with no question asked guarantee.
@@ -162,12 +171,12 @@ export function MoreAboutPaytm({open, handleClick}){
                                             Bank Grade Security with
                                         </div>
                                         <div className="grid grid-cols-[2fr_1fr_2fr_2fr] grid-rows-[1fr_1fr] gap-3">
-                                            <img src="src\assets\Footer\security1.png" alt="security img" />
-                                            <img src="src\assets\Footer\security2.svg" alt="security img" />
-                                            <img src="src\assets\Footer\security3.svg" alt="security img" />
-                                            <img src="src\assets\Footer\security4.svg" alt="security img" />
-                                            <img src="src\assets\Footer\security5.svg" alt="security img" className="w-20" />
-                                            <img src="src\assets\Footer\security6.svg" alt="security img" className="w-20"/>
+                                            <img src={security1} alt="security img" />
+                                            <img src={security2} alt="security img" />
+                                            <img src={security3} alt="security img" />
+                                            <img src={security4} alt="security img" />
+                                            <img src={security5} alt="security img" className="w-20" />
+                                            <img src={security6} alt="security img" className="w-20"/>
                                         </div>
                                     </div>
                                 </div>

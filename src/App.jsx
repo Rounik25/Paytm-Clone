@@ -13,6 +13,9 @@ function App() {
       <main>
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/rechargeBill/mobileRecharge" element={<HomePage />} />
+          <Route path="/rechargeBill/dthRecharge" element={<HomePage />} />
+          <Route path="/rechargeBill/fastTagRecharge" element={<HomePage />} />
         </Routes>
       </main>
 
