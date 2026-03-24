@@ -5,7 +5,7 @@ import { HomePage } from "./HomePage"
 function App() {
   return (
     <div className="h-screen overflow-y-auto flex gap-5 flex-col bg-slate-100 custom-scrollbar">
-      <div className="bg-white sm:h-16 h-23 w-full flex justify-center shadow-lg">
+      <div className="sticky top-0 z-999 bg-white sm:h-15 h-23 w-full flex justify-center shadow-lg">
         <Navbar />
       </div>
 

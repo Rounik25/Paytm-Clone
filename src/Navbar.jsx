@@ -12,12 +12,17 @@ const data = [
 
 export function Navbar(){
     return(
-        <div className="flex h-full w-295 items-center justify-center">
+        <div className="flex h-full w-300 items-center justify-between">
             <div className="flex justify-center items-center h-full pr-5">
                 <img src="src\assets\PaytmLogo.svg" alt="Navbar logo" className="cursor-pointer" />
             </div>
-            <nav className="flex sm:gap-5 text-sm">
-                <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
+            <nav className="flex sm:gap-5 text-sm flex-1 justify-evenly">
+                <NavDropdown label="Ticket Booking" data={data} />
+                <NavDropdown label="Ticket Booking" data={data} />
+                <NavDropdown label="Ticket Booking" data={data} />
+                <NavDropdown label="Ticket Booking" data={data} />
+                <NavDropdown label="Ticket Booking" data={data} />
+                {/* <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Recharge & Bills
                     </div>
@@ -25,15 +30,15 @@ export function Navbar(){
                         <img src="src\assets\down.svg" alt=" down" className="h-5" />
                     </div>
                 </NavLink>
-                <NavDropdown label="Ticket Booking" data={data} />
-                {/* <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
+                
+                <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Ticket Booking
                     </div>
                     <div className="flex h-full items-center p-1">
                         <img src="src\assets\down.svg" alt=" down" className="h-5" />
                     </div>
-                </NavLink> */}
+                </NavLink>
                 <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Payments & Services
@@ -57,12 +62,12 @@ export function Navbar(){
                     <div className="flex h-full items-center p-1">
                         <img src="src\assets\down.svg" alt=" down" className="h-5" />
                     </div>
-                </NavLink>
-                <div className="flex gap-1">
+                </NavLink> */}
+                <div className="flex gap-1 ml-3">
                     <div className="flex h-full items-center">
                         <img src="src\assets\download.svg" alt="download logo" className="h-4" />
                     </div>
-                    <button className="flex h-full items-center text-sky-800 font-semibold cursor-pointer">
+                    <button className="flex h-full items-center text-blue-950 font-semibold cursor-pointer">
                         Download App
                     </button>
                 </div>

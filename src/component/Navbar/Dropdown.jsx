@@ -49,7 +49,7 @@ export default function NavDropdown({
 
   const groups = useMemo(() => normalizeGroups(data), [data]);
 
-//   const activeGroup = groups.find((group) => group.trigger.id === activeGroupId) || null;
+  const activeGroup = groups.find((group) => group.trigger.id === activeGroupId) || null;
 
   const handleNavigate = (link) => {
     if (!link) return;
@@ -86,7 +86,7 @@ export default function NavDropdown({
       )}
       <button
         type="button"
-        className="inline-flex items-center gap-1 font-medium "
+        className="inline-flex items-center gap-1 font-medium text-slate-900"
         aria-expanded={isOpen}
       >
         <span>{label}</span>
@@ -114,18 +114,18 @@ export default function NavDropdown({
 
           <div
             className={cn(
-              "absolute left-1/2 top-full z-30 mt-[8px] -translate-x-1/2 rounded-2xl border border-slate-200 bg-white py-3 shadow-xl",
+              "absolute left-1/2 top-full z-30 mt-[8px] -translate-x-1/2 rounded-lg bg-white py-3 shadow-xl",
               dropdownWidthClass,
               dropdownClassName
             )}
           >
+            <div className="relative">
             {groups.map((group) => {
               const isActive = activeGroupId === group.trigger.id;
 
               return (
                 <div
                   key={group.trigger.id}
-                  className="relative"
                   onMouseEnter={() => {
                     if (group.hasNested) {
                       setActiveGroupId(group.trigger.id);
@@ -138,7 +138,7 @@ export default function NavDropdown({
                     type="button"
                     onClick={() => handleNavigate(group.trigger.link)}
                     className={cn(
-                      "flex w-full items-center justify-between gap-4 px-5 py-3 text-left text-lg font-medium transition hover:bg-sky-50 hover:text-sky-600",
+                      "flex w-full items-center justify-between gap-4 px-5 py-3 text-left text-lg font-medium text-slate-900 transition hover:bg-sky-50 hover:text-sky-600",
                       isActive && "bg-sky-50 text-sky-600",
                       itemClassName
                     )}
@@ -146,29 +146,30 @@ export default function NavDropdown({
                     <span>{group.trigger.name}</span>
                     {group.hasNested && <ChevronRight className="h-5 w-5 shrink-0" />}
                   </button>
-
-                  {group.hasNested && isActive && (
-                    <div
-                      className={cn(
-                        "absolute left-full top-0 ml-3 min-w-[280px] rounded-2xl border border-slate-200 bg-white py-3 shadow-xl",
-                        nestedClassName
-                      )}
-                    >
-                      {group.children.map((child) => (
-                        <button
-                          key={child.id}
-                          type="button"
-                          onClick={() => handleNavigate(child.link)}
-                          className="block w-full px-5 py-3 text-left text-lg font-medium transition hover:bg-sky-50 hover:text-sky-600"
-                        >
-                          {child.name}
-                        </button>
-                      ))}
-                    </div>
-                  )}
                 </div>
               );
             })}
+
+            {activeGroup && activeGroup.hasNested && (
+              <div
+                className={cn(
+                  "absolute left-56 -top-3 min-w-70 rounded-lg bg-white py-3 shadow-2xl",
+                  nestedClassName
+                )}
+              >
+                {activeGroup.children.map((child) => (
+                  <button
+                    key={child.id}
+                    type="button"
+                    onClick={() => handleNavigate(child.link)}
+                    className="block w-full px-5 py-3 text-left text-lg font-medium text-slate-900 transition hover:bg-sky-50 hover:text-sky-600"
+                  >
+                    {child.name}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
           </div>
         </>
       )}
@@ -177,27 +178,27 @@ export default function NavDropdown({
 }
 
 // Example usage:
-export function NavbarExample() {
-  const ticketBookingData = [
-    [{ id: 1, name: "Flight Tickets", link: "/flights" }],
-    [{ id: 2, name: "Train Tickets", link: "/trains" }],
-    [{ id: 3, name: "Bus Tickets", link: "/bus" }],
-  ];
+// export function NavbarExample() {
+//   const ticketBookingData = [
+//     [{ id: 1, name: "Flight Tickets", link: "/flights" }],
+//     [{ id: 2, name: "Train Tickets", link: "/trains" }],
+//     [{ id: 3, name: "Bus Tickets", link: "/bus" }],
+//   ];
 
-  const paymentsServicesData = [
-    [
-      { id: 10, name: "Payments", link: "/payments" },
-      { id: 11, name: "Loans & Credit cards", link: "/payments/loans-credit-cards" },
-      { id: 12, name: "Wealth", link: "/payments/wealth" },
-    ],
-    [{ id: 13, name: "Credit cards", link: "/credit-cards" }],
-    [{ id: 14, name: "Personal Loan", link: "/personal-loan" }],
-  ];
+//   const paymentsServicesData = [
+//     [
+//       { id: 10, name: "Payments", link: "/payments" },
+//       { id: 11, name: "Loans & Credit cards", link: "/payments/loans-credit-cards" },
+//       { id: 12, name: "Wealth", link: "/payments/wealth" },
+//     ],
+//     [{ id: 13, name: "Credit cards", link: "/credit-cards" }],
+//     [{ id: 14, name: "Personal Loan", link: "/personal-loan" }],
+//   ];
 
-  return (
-    <nav className="flex items-center gap-10 p-8">
-      <NavDropdown label="Ticket Booking" data={ticketBookingData} />
-      <NavDropdown label="Payments & Services" data={paymentsServicesData} />
-    </nav>
-  );
-}
+//   return (
+//     <nav className="flex items-center gap-10 p-8">
+//       <NavDropdown label="Ticket Booking" data={ticketBookingData} />
+//       <NavDropdown label="Payments & Services" data={paymentsServicesData} />
+//     </nav>
+//   );
+// }
