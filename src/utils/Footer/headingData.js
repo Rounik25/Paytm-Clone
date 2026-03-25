@@ -20,11 +20,11 @@ export const companyData = [
 ];
 
 export const rechargeAndBillsData = [
-  { text: "Mobile Recharge", link: "mobileRecharge" },
+  { text: "Mobile Recharge", link: "/rechargeBill/mobileRecharge" },
   { text: "Mobile Bill Payments", link: "/" },
   { text: "Datacard Recharge", link: "/" },
   { text: "Datacard Bill Payment", link: "/" },
-  { text: "DTH Recharge", link: "dthRecharge" },
+  { text: "DTH Recharge", link: "/rechargeBill/dthRecharge" },
   { text: "Electricity Bill Payment", link: "/" },
   { text: "Landline Bill Payment", link: "/" },
   { text: "Broadband Bill Payment", link: "/" },
@@ -36,7 +36,7 @@ export const rechargeAndBillsData = [
   { text: "Credit Bill Payment", link: "/" },
   { text: "CableTV Recharge", link: "/" },
   { text: "Devotion", link: "/" },
-  { text: "Fastag Recharge", link: "fastTagRecharge" },
+  { text: "Fastag Recharge", link: "/rechargeBill/fastTagRecharge" },
   { text: "Recharge & Bill Payments App (Android)", link: "/" },
   { text: "Recharge & Bill Payments App (iOS)", link: "/" }
 ];
