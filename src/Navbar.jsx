@@ -3,12 +3,15 @@ import { RechargeBillsData, TicketBookingData, PaymentServicesData, paytmForBusi
 import PaytmLogo from "./assets/PaytmLogo.svg"
 import download from "./assets/download.svg"
 import logoutImg from "./assets/logoutImg.svg"
+import { Link } from "react-router-dom";
 
 export function Navbar(){
     return(
         <div className="flex h-full w-300 items-center justify-between">
             <div className="flex justify-center items-center h-full pr-5 pl-2">
-                <img src={PaytmLogo} alt="Navbar logo" className="cursor-pointer" />
+                <Link to="/">
+                    <img src={PaytmLogo} alt="Navbar logo" className="cursor-pointer" />
+                </Link>
             </div>
             <nav className="flex sm:gap-5 text-sm flex-1 justify-evenly">
                 <NavDropdown label="Recharge & Bills" data={RechargeBillsData} dimBackground />

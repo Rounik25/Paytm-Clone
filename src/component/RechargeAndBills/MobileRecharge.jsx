@@ -65,10 +65,19 @@ export function MobileRecharge() {
             </div>
             <div>
               <FloatingSelectInput
-                id="recharge-mobile-number"
+                id="recharge-mobile-operator"
                 label="Operator"
                 value={operator}
                 options={["Airtel", "BSNL", "Jio", "MTNL", "Vi"]}
+                onChange={(e) => setOperator(e.target.value)}
+              />
+            </div>
+            <div>
+              <FloatingSelectInput
+                id="recharge-mobile-operator"
+                label="Operator"
+                value={operator}
+                options={["All circles", "Delhi", "Madhya Pradesh", "Uttar Pradesh", "West Bengal"]}
                 onChange={(e) => setOperator(e.target.value)}
               />
             </div>

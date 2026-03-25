@@ -10,7 +10,7 @@ const dataAll = {
 };
 
 export function Products() {
-    const [allProducts, setAllProducts] = useState(true);
+    const [allProducts, setAllProducts] = useState(false);
 
     return (
         <>

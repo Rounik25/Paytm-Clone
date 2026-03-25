@@ -7,6 +7,7 @@ import { Navigate } from "react-router-dom";
 import { RechargeAndBills } from "./pages/RechargeAndBills";
 import { DthRecharge } from "./component/RechargeAndBills/DthRecharge";
 import { FasTagRecharge } from "./component/RechargeAndBills/FasTagRecharge";
+import { ToBeUpdated } from "./pages/ToBeUpdated";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
       <main>
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/toBeUpdated" element={<ToBeUpdated />} />
 
           <Route path="/rechargeBill" element={<RechargeAndBills />}>
             <Route index element={<Navigate to="mobileRecharge" replace />} />
