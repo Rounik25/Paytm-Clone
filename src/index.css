@@ -21,4 +21,22 @@
   .text-smallest{
     font-size: 0.65rem;
   }
+
+
+  .custom-scrollbar2::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .custom-scrollbar2::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar2::-webkit-scrollbar-thumb {
+    background-color: #00baf2;
+    border-radius: 9999px;
+  }
+
+  .custom-scrollbar2::-webkit-scrollbar-thumb:hover {
+    background-color: #00baf2;
+  }
 }

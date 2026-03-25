@@ -153,7 +153,7 @@ export default function NavDropdown({
             {activeGroup && activeGroup.hasNested && (
               <div
                 className={cn(
-                  "absolute left-56 -top-3 min-w-50 rounded-lg bg-white py-3 shadow-2xl",
+                  "absolute left-58 -top-3 min-h-[calc(100%+24px)] min-w-50 rounded-lg bg-white py-3 shadow-2xl",
                   nestedClassName
                 )}
               >

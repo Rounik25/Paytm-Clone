@@ -29,10 +29,5 @@ export const productData = [
         icon: "src/assets/HomePage/Products/LoanPayment.png",
         link: "/"
     },
-    {
-        id: 6,
-        name: "View All Products",
-        icon: "src/assets/HomePage/Products/AllProduct.png",
-        link: "/"
-    },
+    
 ]

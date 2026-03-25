@@ -1,6 +1,5 @@
 import prepaidPostpaid from "../../../assets/Pages/MobileRecharge/prepaid_postpaid.avif"
 import electricity from "../../../assets/Pages/MobileRecharge/Electricity.avif"
-import more from "../../../assets/Pages/MobileRecharge/more.svg"
 import dth from "../../../assets/Pages/MobileRecharge/DTH.avif"
 import metro from "../../../assets/Pages/MobileRecharge/metro.avif"
 import broadband from "../../../assets/Pages/MobileRecharge/broadband.avif"
@@ -76,12 +75,6 @@ export const navigationData = [
         id:11,
         name: "Insurance/LIC Premium",
         icon: insurance,
-        link: "/toBeUpdated",
-    },
-    {
-        id: 12,
-        name: "More",
-        icon: more,
         link: "/toBeUpdated",
     },
 ]
