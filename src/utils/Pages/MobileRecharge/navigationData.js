@@ -1,7 +1,7 @@
 import prepaidPostpaid from "../../../assets/Pages/MobileRecharge/prepaid_postpaid.avif"
 import electricity from "../../../assets/Pages/MobileRecharge/Electricity.avif"
 import dth from "../../../assets/Pages/MobileRecharge/DTH.avif"
-import metro from "../../../assets/Pages/MobileRecharge/metro.avif"
+import fastTag from "../../../assets/Pages/MobileRecharge/fastTag.svg"
 import broadband from "../../../assets/Pages/MobileRecharge/broadband.avif"
 import education from "../../../assets/Pages/MobileRecharge/education.avif"
 import payLoan from "../../../assets/Pages/MobileRecharge/payLoan.webp"
@@ -31,9 +31,9 @@ export const navigationData = [
     },
     {
         id: 4,
-        name: "Metro",
-        icon: metro,
-        link: "/toBeUpdated",
+        name: "FasTag",
+        icon: fastTag,
+        link: "fastTagRecharge",
     },
     {
         id: 5,
