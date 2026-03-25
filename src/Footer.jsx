@@ -3,11 +3,11 @@ import { MoreAboutPaytm } from "./component/Footer/MoreAboutPaytm";
 import { Career } from "./component/Footer/Career";
 import { CommonSnippet } from "./component/Footer/CommonSnippet";
 import { investorData, companyData, rechargeAndBillsData, loanAndInsuranceData, bookTravelData, investmentsData, loansAndCreditData, financialToolsData } from "./utils/Footer/headingData";
-import facebook from "./assets/Footer/facebook.svg"
-import instagram from "./assets/Footer/instagram.svg"
-import linkedin from "./assets/Footer/linkedin.svg"
-import twitter from "./assets/Footer/twitter.svg"
-import youtube from "./assets/Footer/youtube.svg"
+import facebook from "./assets/Footer_img/facebook.svg"
+import instagram from "./assets/Footer_img/instagram.svg"
+import linkedin from "./assets/Footer_img/linkedin.svg"
+import twitter from "./assets/Footer_img/twitter.svg"
+import youtube from "./assets/Footer_img/youtube.svg"
 
 
 

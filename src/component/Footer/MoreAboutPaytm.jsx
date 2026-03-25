@@ -1,13 +1,13 @@
 import { X, Plus } from "lucide-react"
-import logo1 from "../../assets/Footer/logo1.svg"
-import logo2 from "../../assets/Footer/logo2.svg"
-import logo3 from "../../assets/Footer/logo3.svg"
-import security1 from "../../assets/Footer/security1.png"
-import security2 from "../../assets/Footer/security2.svg"
-import security3 from "../../assets/Footer/security3.svg"
-import security4 from "../../assets/Footer/security4.svg"
-import security5 from "../../assets/Footer/security5.svg"
-import security6 from "../../assets/Footer/security6.svg"
+import logo1 from "../../assets/Footer_img/logo1.svg"
+import logo2 from "../../assets/Footer_img/logo2.svg"
+import logo3 from "../../assets/Footer_img/logo3.svg"
+import security1 from "../../assets/Footer_img/security1.png"
+import security2 from "../../assets/Footer_img/security2.svg"
+import security3 from "../../assets/Footer_img/security3.svg"
+import security4 from "../../assets/Footer_img/security4.svg"
+import security5 from "../../assets/Footer_img/security5.svg"
+import security6 from "../../assets/Footer_img/security6.svg"
 
 export function MoreAboutPaytm({open, handleClick}){
     return(

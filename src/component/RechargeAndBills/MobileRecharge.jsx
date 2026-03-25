@@ -1,9 +1,55 @@
+import { useState } from "react";
+
 export function MobileRecharge() {
+  const [rechargeType, setRechargeType] = useState("Prepaid")
+  const [heading, setHeading] = useState("Recharge or Pay Mobile Bill")
+  
   return (
     <div className="flex w-full pb-5 justify-center">
       <div className="-mt-18 h-100 w-345 flex flex-col">
-        <div className="flex flex-col w-105 bg-white px-10 pt-5 pb-10 rounded-xl gap-5">
-            <div className="text-lg font-medium mt-4">Recharge or Pay Mobile Bill</div>
+        <div className="flex flex-col w-105 bg-white px-10 pt-5 pb-10 rounded-xl gap-5 overflow-hidden">
+          <div className="flex flex-col gap-2">
+            <div className="text-lg font-medium mt-4">{heading}</div>
+            <div className="flex gap-3">
+              <label className="flex items-center gap-2 cursor-pointer">
+                <input
+                  type="radio"
+                  name="rechargeType"
+                  value="Prepaid"
+                  checked={rechargeType === "Prepaid"}
+                  onChange={(e) => setRechargeType(e.target.value)}
+                  className="appearance-none w-4 h-4 rounded-full border-2 border-gray-400 flex items-center justify-center 
+                hover:border-sky-400
+                checked:border-sky-400
+                checked:before:content-[''] checked:before:w-2 checked:before:h-2 
+                checked:before:bg-sky-400 checked:before:rounded-full
+                transition-all duration-200 ease-in-out"
+                />
+                <span className="text-md text-gray-500">Prepaid</span>
+              </label>
+
+              {/* Round Trip */}
+              <label className="flex items-center gap-2 cursor-pointer">
+                <input
+                  type="radio"
+                  name="rechargeType"
+                  value="Postpaid"
+                  checked={rechargeType === "Postpaid"}
+                  onChange={(e) => setRechargeType(e.target.value)}
+                  className="appearance-none w-4 h-4 rounded-full border-2 border-gray-400 flex items-center justify-center 
+                hover:border-sky-400
+                checked:border-sky-400
+                checked:before:content-[''] checked:before:w-2 checked:before:h-2 
+                checked:before:bg-sky-400 checked:before:rounded-full
+                transition-all duration-200 ease-in-out"
+                />
+                <span className="text-md text-gray-500">Postpaid</span>
+              </label>
+            </div>
+          </div>
+          <div className="flex flex-col gap-3">
+              <div></div>
+          </div>
         </div>
       </div>
     </div>
