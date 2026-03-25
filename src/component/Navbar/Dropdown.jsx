@@ -39,9 +39,10 @@ export default function NavDropdown({
   dropdownClassName = "",
   itemClassName = "",
   nestedClassName = "",
-  dropdownWidthClass = "min-w-[240px]",
+  dropdownWidthClass = "min-w-60",
   dimBackground = false,
   dimClassName = "bg-slate-950/20",
+  overlayTopClass = "top-15",
   onNavigate,
 }) {
   const [isOpen, setIsOpen] = useState(false);
@@ -80,7 +81,11 @@ export default function NavDropdown({
     >
       {isOpen && dimBackground && (
         <div
-          className={cn("fixed inset-0 top-20 z-20 transition-opacity", dimClassName)}
+          className={cn(
+            "fixed inset-x-0 bottom-0 z-10 pointer-events-none",
+            overlayTopClass,
+            dimClassName
+          )}
           aria-hidden="true"
         />
       )}
@@ -120,56 +125,56 @@ export default function NavDropdown({
             )}
           >
             <div className="relative">
-            {groups.map((group) => {
-              const isActive = activeGroupId === group.trigger.id;
+              {groups.map((group) => {
+                const isActive = activeGroupId === group.trigger.id;
 
-              return (
+                return (
+                  <div
+                    key={group.trigger.id}
+                    onMouseEnter={() => {
+                      if (group.hasNested) {
+                        setActiveGroupId(group.trigger.id);
+                      } else {
+                        setActiveGroupId(null);
+                      }
+                    }}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => handleNavigate(group.trigger.link)}
+                      className={cn(
+                        "flex w-full items-center justify-between gap-4 px-5 py-3 text-left text-sm font-medium transition hover:bg-sky-50 hover:text-sky-600",
+                        isActive && "bg-sky-50 text-sky-600",
+                        itemClassName
+                      )}
+                    >
+                      <span>{group.trigger.name}</span>
+                      {group.hasNested && <ChevronRight className="h-5 w-5 shrink-0" />}
+                    </button>
+                  </div>
+                );
+              })}
+
+              {activeGroup && activeGroup.hasNested && (
                 <div
-                  key={group.trigger.id}
-                  onMouseEnter={() => {
-                    if (group.hasNested) {
-                      setActiveGroupId(group.trigger.id);
-                    } else {
-                      setActiveGroupId(null);
-                    }
-                  }}
+                  className={cn(
+                    "absolute left-58 -top-3 min-h-[calc(100%+24px)] min-w-50 rounded-lg bg-white py-3 shadow-2xl",
+                    nestedClassName
+                  )}
                 >
-                  <button
-                    type="button"
-                    onClick={() => handleNavigate(group.trigger.link)}
-                    className={cn(
-                      "flex w-full items-center justify-between gap-4 px-5 py-3 text-left text-sm font-medium transition hover:bg-sky-50 hover:text-sky-600",
-                      isActive && "bg-sky-50 text-sky-600",
-                      itemClassName
-                    )}
-                  >
-                    <span>{group.trigger.name}</span>
-                    {group.hasNested && <ChevronRight className="h-5 w-5 shrink-0" />}
-                  </button>
+                  {activeGroup.children.map((child) => (
+                    <button
+                      key={child.id}
+                      type="button"
+                      onClick={() => handleNavigate(child.link)}
+                      className="block w-full px-5 py-3 text-left text-sm font-medium transition hover:bg-sky-50 hover:text-sky-600"
+                    >
+                      {child.name}
+                    </button>
+                  ))}
                 </div>
-              );
-            })}
-
-            {activeGroup && activeGroup.hasNested && (
-              <div
-                className={cn(
-                  "absolute left-58 -top-3 min-h-[calc(100%+24px)] min-w-50 rounded-lg bg-white py-3 shadow-2xl",
-                  nestedClassName
-                )}
-              >
-                {activeGroup.children.map((child) => (
-                  <button
-                    key={child.id}
-                    type="button"
-                    onClick={() => handleNavigate(child.link)}
-                    className="block w-full px-5 py-3 text-left text-sm font-medium transition hover:bg-sky-50 hover:text-sky-600"
-                  >
-                    {child.name}
-                  </button>
-                ))}
-              </div>
-            )}
-          </div>
+              )}
+            </div>
           </div>
         </>
       )}

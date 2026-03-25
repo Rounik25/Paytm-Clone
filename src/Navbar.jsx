@@ -11,11 +11,11 @@ export function Navbar(){
                 <img src={PaytmLogo} alt="Navbar logo" className="cursor-pointer" />
             </div>
             <nav className="flex sm:gap-5 text-sm flex-1 justify-evenly">
-                <NavDropdown label="Recharge & Bills" data={RechargeBillsData} />
-                <NavDropdown label="Ticket Booking" data={TicketBookingData} />
-                <NavDropdown label="Payments & Services" data={PaymentServicesData} />
-                <NavDropdown label="Paytm for Business" data={paytmForBusinessData} />
-                <NavDropdown label="Company" data={companyData} />
+                <NavDropdown label="Recharge & Bills" data={RechargeBillsData} dimBackground />
+                <NavDropdown label="Ticket Booking" data={TicketBookingData} dimBackground />
+                <NavDropdown label="Payments & Services" data={PaymentServicesData} dimBackground />
+                <NavDropdown label="Paytm for Business" data={paytmForBusinessData} dimBackground />
+                <NavDropdown label="Company" data={companyData} dimBackground />
                 {/* <NavLink to="/" className="flex min-h-0 h-15 max-w-45 min-w-0 font-semibold item-center justify-center py-3">
                     <div className="h-full flex flex-wrap items-center ">
                         Recharge & Bills
