@@ -112,7 +112,7 @@ export function FloatingSelectInput({
           onKeyDown={handleKeyDown}
           aria-haspopup="listbox"
           aria-expanded={isOpen}
-          className="peer h-14 w-full cursor-pointer border-b border-gray-400 bg-white text-lg font-semibold outline-none px-2 pt-5 pb-1 pr-16"
+          className="peer h-14 w-full cursor-pointer border-b border-gray-400 bg-white text-md font-semibold outline-none px-2 pt-5 pb-1 pr-16"
           required
         />
 

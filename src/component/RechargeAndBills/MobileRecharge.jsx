@@ -5,10 +5,16 @@ import { FloatingSelectInput } from "./FloatingSelectInput";
 export function MobileRecharge() {
   const [rechargeType, setRechargeType] = useState("Prepaid")
   const [operator, setOperator] = useState("")
+  const [circle, setCircle] = useState("")
   const [mobileNumber, setMobileNumber] = useState("");
+  const [amount, setAmount] = useState("")
   const handleMobileChange = (event) => {
     const numericValue = event.target.value.replace(/\D/g, "").slice(0, 10);
     setMobileNumber(numericValue);
+  };
+  const handleAmountChange = (event) => {
+    const numericValue = event.target.value.replace(/\D/g, "").slice(0, 10);
+    setAmount(numericValue);
   };
   console.log(operator)
   return (
@@ -72,13 +78,21 @@ export function MobileRecharge() {
                 onChange={(e) => setOperator(e.target.value)}
               />
             </div>
-            <div>
+            {operator!=="" && <div>
               <FloatingSelectInput
-                id="recharge-mobile-operator"
-                label="Operator"
-                value={operator}
+                id="recharge-operator-circle"
+                label="Circle"
+                value={circle}
                 options={["All circles", "Delhi", "Madhya Pradesh", "Uttar Pradesh", "West Bengal"]}
-                onChange={(e) => setOperator(e.target.value)}
+                onChange={(e) => setCircle(e.target.value)}
+              />
+            </div>}
+            <div>
+              <FloatingNumberInput
+                id="recharge-mobile-amount"
+                label="Amount"
+                value={amount}
+                onChange={handleAmountChange}
               />
             </div>
             <div className="h-20"></div>
