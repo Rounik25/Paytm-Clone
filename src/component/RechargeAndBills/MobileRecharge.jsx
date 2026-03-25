@@ -1,15 +1,22 @@
 import { useState } from "react";
+import { FloatingNumberInput } from "./FloatingNumberInput";
+import { FloatingSelectInput } from "./FloatingSelectInput";
 
 export function MobileRecharge() {
   const [rechargeType, setRechargeType] = useState("Prepaid")
-  const [heading, setHeading] = useState("Recharge or Pay Mobile Bill")
-  
+  const [operator, setOperator] = useState("")
+  const [mobileNumber, setMobileNumber] = useState("");
+  const handleMobileChange = (event) => {
+    const numericValue = event.target.value.replace(/\D/g, "").slice(0, 10);
+    setMobileNumber(numericValue);
+  };
+  console.log(operator)
   return (
     <div className="flex w-full pb-5 justify-center">
       <div className="-mt-18 h-100 w-345 flex flex-col">
         <div className="flex flex-col w-105 bg-white px-10 pt-5 pb-10 rounded-xl gap-5 overflow-hidden">
           <div className="flex flex-col gap-2">
-            <div className="text-lg font-medium mt-4">{heading}</div>
+            <div className="text-lg font-medium mt-4">Heading section</div>
             <div className="flex gap-3">
               <label className="flex items-center gap-2 cursor-pointer">
                 <input
@@ -48,7 +55,24 @@ export function MobileRecharge() {
             </div>
           </div>
           <div className="flex flex-col gap-3">
-              <div></div>
+            <div>
+              <FloatingNumberInput
+                id="recharge-mobile-number"
+                label="Mobile Number"
+                value={mobileNumber}
+                onChange={handleMobileChange}
+              />
+            </div>
+            <div>
+              <FloatingSelectInput
+                id="recharge-mobile-number"
+                label="Operator"
+                value={operator}
+                options={["Airtel", "BSNL", "Jio", "MTNL", "Vi"]}
+                onChange={(e) => setOperator(e.target.value)}
+              />
+            </div>
+            <div className="h-20"></div>
           </div>
         </div>
       </div>
